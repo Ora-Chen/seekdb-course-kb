@@ -1,0 +1,4 @@
+-r requirements-win.txt
+numpy==2.3.5
+onnxruntime==1.32.0
+tokenizers==0.23.3

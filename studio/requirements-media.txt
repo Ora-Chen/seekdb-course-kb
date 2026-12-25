@@ -1,0 +1,6 @@
+-r requirements-text.txt
+Pillow==13.0.0
+sentencepiece==0.2.1
+faster-whisper==1.2.1
+ai-edge-litert==2.5.0
+rapidocr-onnxruntime==1.4.4
