@@ -1,0 +1,5 @@
+-r ../requirements.txt
+Flask==3.1.2
+psutil==7.2.2
+PyMuPDF==2.3
+python-dotenv==1.2.4
