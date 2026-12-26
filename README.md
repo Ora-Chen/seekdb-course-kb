@@ -51,3 +51,8 @@ notepad .env
 ```
 
 初版在临时目录创建 SeekDB，用手工三维向量验证课程统计、同学笔记隔离和退课后不可见。新版文本向量为可选的 512 维 BGE，配置方法见[运行指南](docs/配置与运行.md)。
+
+
+## 许可 / License
+
+本项目原创软件代码及项目作者有权授权的文档采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)（LicenseRef-MITNC-1.0）。该许可为源码可用许可，并非 OSI 认可的开源许可证。第三方依赖、图标、各自许可的模型权重及第三方课程材料、模板不因本许可获得额外授权；其原版权声明和适用许可保持不变。许可文本基于 [The Shop MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE)。
